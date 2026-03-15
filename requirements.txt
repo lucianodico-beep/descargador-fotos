@@ -1,0 +1,5 @@
+instaloader==4.13.1
+requests==2.32.3
+beautifulsoup4==4.13.3
+yt-dlp==2025.1.26
+rich==13.9.4
